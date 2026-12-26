@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Pawfect Match</string>
+    <string name="app_tagline">Your Lifestyle. Your Companion. Your Perfect Match.</string>
+    <string name="app_subtitle">Thoughtful, offline-first dog breed discovery built around your real life.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_breeds">Breeds</string>
+    <string name="nav_assess">Assess</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_eyebrow">TRANSPARENT LIFESTYLE DISCOVERY</string>
+    <string name="onboarding_title">Find the companion who fits your rhythm</string>
+    <string name="onboarding_body">Pawfect Match guides you through your home, schedule, energy, family, and budget—no logins, no paid APIs, and no guesswork.</string>
+    <string name="action_start_matching">Start Matching</string>
+    <string name="action_explore_breeds">Explore Breeds</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_back">Back</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear_filters">Clear Filters</string>
+    <string name="action_retake">Retake Assessment</string>
+    <string name="action_view_summary">View Summary</string>
+
+    <!-- Home -->
+    <string name="home_welcome_default">Welcome back</string>
+    <string name="home_assessment_title">Lifestyle Assessment</string>
+    <string name="home_how_it_works">How Pawfect Match Works</string>
+
+    <!-- Questionnaire -->
+    <string name="questionnaire_required_error">Please select at least one option to continue.</string>
+    <string name="questionnaire_saved_summary">Your Lifestyle Profile</string>
+
+    <!-- Breeds -->
+    <string name="breeds_search_hint">Search breeds, origins, traits...</string>
+    <string name="breeds_empty_title">No breeds match your filters</string>
+    <string name="breeds_empty_body">Try clearing a category, size filter, or search term to see all global breeds in the local catalog.</string>
+
+    <!-- Favorites -->
+    <string name="favorites_empty_title">No saved favorites yet</string>
+    <string name="favorites_empty_body">Tap the heart on any dog breed to keep your shortlist handy—even offline.</string>
+    <string name="favorites_removed">Removed from Favorites</string>
+    <string name="action_undo">Undo</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="profile_about_title">About Pawfect Match</string>
+    <string name="profile_privacy_title">Privacy &amp; Offline Storage</string>
+    <string name="profile_privacy_body">Pawfect Match is 100% offline-first. No account, login, or internet connection is required. Your name, region, theme preferences, questionnaire answers, and saved favorites stay strictly on your device in Android DataStore and are never sent to external servers.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream_background">#FBF7F0</color>
+    <color name="forest_primary">#1E4D36</color>
+    <color name="forest_icon_bg">#245537</color>
+    <color name="terracotta_accent">#E07A43</color>
+    <color name="espresso_text">#1F2420</color>
+    <color name="woodland_dark">#121814</color>
+</resources>

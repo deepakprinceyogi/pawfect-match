@@ -1,0 +1,6 @@
+{
+  "name": "Pawfect Match",
+  "description": "Discover dog breeds suited to your lifestyle, home, family, and budget through an offline-first transparent lifestyle assessment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

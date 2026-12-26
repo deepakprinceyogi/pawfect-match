@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "phaseNote": "Phase 1 foundation covering all 20 lifestyle categories (1 core question per category). Designed to expand cleanly to 40+ adaptive questions in Phase 2.",
+  "questions": [
+    {
+      "id": "q_living_situation",
+      "categoryId": "living_situation",
+      "stepOrder": 1,
+      "title": "Where do you currently live?",
+      "description": "Your home type shapes space, stairs, elevators, and outdoor potty access.",
+      "helpTip": "Many calm large dogs do wonderfully in apartments, while vocal hounds can struggle with thin shared walls.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "space_and_access",
+      "options": [
+        { "id": "apt_no_lift", "label": "Apartment or flat", "subtitle": "Shared walls, indoor entry, no private yard", "tag": "apartment" },
+        { "id": "townhouse", "label": "Townhouse or duplex", "subtitle": "Multiple floors, small patio or balcony", "tag": "townhouse" },
+        { "id": "house_small_yard", "label": "House with small yard", "subtitle": "Private entry and compact fenced area", "tag": "house_small" },
+        { "id": "house_large_yard", "label": "House with large yard or acreage", "subtitle": "Generous outdoor space or rural setting", "tag": "house_large" }
+      ]
+    },
+    {
+      "id": "q_home_environment",
+      "categoryId": "home_environment",
+      "stepOrder": 2,
+      "title": "What best describes your home's vibe?",
+      "description": "Select the features that apply to your everyday indoor and outdoor environment.",
+      "helpTip": "Multi-select helps capture nuance like frequent visitors alongside a calm household.",
+      "selectionType": "MULTI_SELECT",
+      "required": true,
+      "weightDomain": "environment_stimuli",
+      "options": [
+        { "id": "calm_quiet", "label": "Quiet & peaceful", "subtitle": "Low foot traffic, predictable energy", "tag": "quiet" },
+        { "id": "busy_social", "label": "Lively & social", "subtitle": "Frequent guests, friends, or family gatherings", "tag": "social" },
+        { "id": "fenced_garden", "label": "Securely fenced garden", "subtitle": "Safe off-leash sniffing and potty breaks", "tag": "fenced" },
+        { "id": "stairs_only", "label": "Multiple flights of stairs", "subtitle": "Important for giant breeds & senior joints", "tag": "stairs" }
+      ]
+    },
+    {
+      "id": "q_daily_routine",
+      "categoryId": "daily_routine",
+      "stepOrder": 3,
+      "title": "How structured is your daily routine?",
+      "description": "Dogs thrive on predictability—some prefer cozy consistency while others love spontaneous outings.",
+      "helpTip": "Consistent feeding and walk windows make housetraining and calm indoor behavior much easier.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "routine_predictability",
+      "options": [
+        { "id": "very_consistent", "label": "Very consistent", "subtitle": "Similar wake, meal, and walk times daily", "tag": "consistent" },
+        { "id": "somewhat_flexible", "label": "Mostly steady, flexible weekends", "subtitle": "Structured weekdays, relaxed Saturday/Sunday", "tag": "balanced" },
+        { "id": "variable_shifts", "label": "Unpredictable or rotating schedule", "subtitle": "Shift work or irregular hours", "tag": "variable" }
+      ]
+    },
+    {
+      "id": "q_work_schedule",
+      "categoryId": "work_schedule",
+      "stepOrder": 4,
+      "title": "How long would your dog be home alone on typical weekdays?",
+      "description": "Alone-time tolerance is critical for dog welfare and preventing separation anxiety.",
+      "helpTip": "If you are away 6+ hours regularly, plan for a dog walker, trusted neighbor, or daycare.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "alone_time",
+      "options": [
+        { "id": "rarely_alone", "label": "Under 2 hours", "subtitle": "Work from home or someone is always home", "tag": "wfh" },
+        { "id": "short_window", "label": "2 to 4 hours", "subtitle": "Part-time away or midday check-in", "tag": "short_alone" },
+        { "id": "moderate_window", "label": "4 to 6 hours", "subtitle": "Typical split workday with planning", "tag": "moderate_alone" },
+        { "id": "long_window", "label": "6 to 9 hours", "subtitle": "Full workday away (walker/care helpful)", "tag": "long_alone" }
+      ]
+    },
+    {
+      "id": "q_exercise_activity",
+      "categoryId": "exercise_activity",
+      "stepOrder": 5,
+      "title": "How much active outdoor exercise can you realistically commit daily?",
+      "description": "Count brisk walks, hikes, running, fetch, and active training—be honest about rainy days.",
+      "helpTip": "Under-exercised high-drive dogs often invent their own jobs, like chewing furniture or barking.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "energy_output",
+      "options": [
+        { "id": "ex_30", "label": "20–30 minutes", "subtitle": "Short relaxed neighborhood strolls", "tag": "low_energy" },
+        { "id": "ex_60", "label": "45–60 minutes", "subtitle": "Daily brisk walks and light playtime", "tag": "moderate_energy" },
+        { "id": "ex_90", "label": "60–90 minutes", "subtitle": "Active walks, park fetch, or jogging", "tag": "high_energy" },
+        { "id": "ex_120", "label": "90+ minutes & adventures", "subtitle": "Long hikes, trails, or dog sports", "tag": "athlete_energy" }
+      ]
+    },
+    {
+      "id": "q_personality_lifestyle",
+      "categoryId": "personality_lifestyle",
+      "stepOrder": 6,
+      "title": "Which companion personalities appeal to you most?",
+      "description": "Choose up to all that feel like a natural fit for your energy.",
+      "helpTip": "Notice the balance between Velcro cuddling and independent poise.",
+      "selectionType": "MULTI_SELECT",
+      "required": true,
+      "weightDomain": "temperament_fit",
+      "options": [
+        { "id": "affectionate_velcro", "label": "Affectionate & cuddly", "subtitle": "Loves staying close beside you", "tag": "velcro" },
+        { "id": "calm_mellow", "label": "Calm & easygoing", "subtitle": "Relaxes easily indoors after a walk", "tag": "calm" },
+        { "id": "playful_goofy", "label": "Playful & cheerful", "subtitle": "Up for toys, games, and laughs", "tag": "playful" },
+        { "id": "independent_poised", "label": "Independent & dignified", "subtitle": "Enjoys company without constant hovering", "tag": "independent" }
+      ]
+    },
+    {
+      "id": "q_family_children",
+      "categoryId": "family_children",
+      "stepOrder": 7,
+      "title": "Who lives in or frequently visits your home?",
+      "description": "Select everyone who will regularly interact with your dog.",
+      "helpTip": "Sturdy, patient temperaments are especially valuable around toddlers learning gentle hands.",
+      "selectionType": "MULTI_SELECT",
+      "required": true,
+      "weightDomain": "family_safety",
+      "options": [
+        { "id": "adults_only", "label": "Adults only", "subtitle": "No children living or visiting often", "tag": "adults" },
+        { "id": "young_children", "label": "Young children (0–6 yrs)", "subtitle": "Needs gentle, patient, sturdy tolerance", "tag": "toddlers" },
+        { "id": "older_children", "label": "Older kids or teens (7+ yrs)", "subtitle": "Great companions for play and training", "tag": "kids_older" },
+        { "id": "seniors", "label": "Older adults / seniors", "subtitle": "Values calm leash manners and lower pull", "tag": "seniors" }
+      ]
+    },
+    {
+      "id": "q_existing_pets",
+      "categoryId": "existing_pets",
+      "stepOrder": 8,
+      "title": "Do you share your home with other pets?",
+      "description": "Prey drive and dog-to-dog sociability vary dramatically across breed groups.",
+      "helpTip": "Terriers and sighthounds often require extra management around cats or small mammals.",
+      "selectionType": "MULTI_SELECT",
+      "required": true,
+      "weightDomain": "pet_compatibility",
+      "options": [
+        { "id": "no_pets", "label": "No other pets right now", "subtitle": "Dog will be the only animal at home", "tag": "only_pet" },
+        { "id": "has_dog", "label": "Another dog", "subtitle": "Looking for a friendly canine buddy", "tag": "has_dog" },
+        { "id": "has_cat", "label": "Cat(s)", "subtitle": "Low prey drive and gentle manners matter", "tag": "has_cat" },
+        { "id": "small_pets", "label": "Small pets or birds", "subtitle": "Rabbits, guinea pigs, or caged pets", "tag": "small_pets" }
+      ]
+    },
+    {
+      "id": "q_dog_size",
+      "categoryId": "dog_size",
+      "stepOrder": 9,
+      "title": "Which adult dog sizes feel comfortable for you?",
+      "description": "Select one or more size ranges you could comfortably lift, transport, and house.",
+      "helpTip": "Larger dogs bring higher food, medication, and boarding costs over their lifetime.",
+      "selectionType": "MULTI_SELECT",
+      "required": true,
+      "weightDomain": "size_preference",
+      "options": [
+        { "id": "size_small", "label": "Small (under 12 kg / 26 lb)", "subtitle": "Easy to carry and travel-friendly", "tag": "small" },
+        { "id": "size_medium", "label": "Medium (12–24 kg / 26–53 lb)", "subtitle": "Versatile, sturdy, manageable outdoors", "tag": "medium" },
+        { "id": "size_large", "label": "Large (25–38 kg / 55–84 lb)", "subtitle": "Classic athletic family presence", "tag": "large" },
+        { "id": "size_giant", "label": "Giant (38+ kg / 85+ lb)", "subtitle": "Needs room, strength, and larger budgets", "tag": "giant" }
+      ]
+    },
+    {
+      "id": "q_coat_shedding",
+      "categoryId": "coat_shedding",
+      "stepOrder": 10,
+      "title": "How comfortable are you with dog hair and shedding?",
+      "description": "Honest expectations keep both your home and your grooming calendar stress-free.",
+      "helpTip": "Low-shedding curly coats drop less hair on floors but typically require regular salon haircuts.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "shedding_tolerance",
+      "options": [
+        { "id": "shed_minimal", "label": "Minimal shedding preferred", "subtitle": "Sensitive to loose fur or mild allergies", "tag": "minimal_shed" },
+        { "id": "shed_light", "label": "Light to moderate shedding", "subtitle": "Happy to vacuum weekly", "tag": "light_shed" },
+        { "id": "shed_heavy_ok", "label": "Heavy shedding is totally fine", "subtitle": "Fur is just part of living with a dog", "tag": "heavy_shed_ok" }
+      ]
+    },
+    {
+      "id": "q_grooming_commitment",
+      "categoryId": "grooming_commitment",
+      "stepOrder": 11,
+      "title": "How much time and budget can you put into grooming?",
+      "description": "Includes brushing at home, ear cleaning, nail trims, and salon visits.",
+      "helpTip": "Skipping coat care on wavy/curly breeds quickly causes painful mats close to the skin.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "grooming_effort",
+      "options": [
+        { "id": "groom_low", "label": "Low maintenance", "subtitle": "Quick weekly wipe-down or occasional bath", "tag": "low_groom" },
+        { "id": "groom_medium", "label": "Moderate weekly brushing", "subtitle": "20–60 minutes a week at home", "tag": "mod_groom" },
+        { "id": "groom_high", "label": "Frequent brushing & pro trims", "subtitle": "Happy to brush regularly & visit groomers", "tag": "high_groom" }
+      ]
+    },
+    {
+      "id": "q_noise_tolerance",
+      "categoryId": "noise_tolerance",
+      "stepOrder": 12,
+      "title": "How much barking or vocalizing works in your home?",
+      "description": "Consider neighbors, apartment rules, home-office calls, and light sleepers.",
+      "helpTip": "Even naturally quiet breeds can bark if under-stimulated or bored.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "noise_tolerance",
+      "options": [
+        { "id": "noise_quiet", "label": "Very quiet preferred", "subtitle": "Shared walls or sensitive work calls", "tag": "very_quiet" },
+        { "id": "noise_alert", "label": "Occasional alert barking is fine", "subtitle": "Doesn't mind a quick hello at the door", "tag": "moderate_noise" },
+        { "id": "noise_vocal_ok", "label": "Vocal dogs don't bother me", "subtitle": "Detached home or tolerant neighbors", "tag": "vocal_ok" }
+      ]
+    },
+    {
+      "id": "q_training_experience",
+      "categoryId": "training_experience",
+      "stepOrder": 13,
+      "title": "What is your experience with training dogs?",
+      "description": "This helps distinguish eager first-timer partners from independent or high-drive thinkers.",
+      "helpTip": "First-time owners often flourish with reward-focused, biddable dogs and a local group class.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "experience_level",
+      "options": [
+        { "id": "exp_first", "label": "First-time dog owner", "subtitle": "Excited to learn with an eager companion", "tag": "beginner" },
+        { "id": "exp_some", "label": "Some past experience", "subtitle": "Raised or cared for a family dog before", "tag": "intermediate" },
+        { "id": "exp_experienced", "label": "Experienced trainer", "subtitle": "Comfortable with drive, scent, or independent breeds", "tag": "advanced" }
+      ]
+    },
+    {
+      "id": "q_puppy_or_adult",
+      "categoryId": "puppy_or_adult",
+      "stepOrder": 14,
+      "title": "Which life stage are you leaning toward?",
+      "description": "Puppies demand months of round-the-clock guidance, while adults offer clearer personalities.",
+      "helpTip": "Adult rescues let you see settled energy level, coat, and housetraining habits upfront.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "age_stage",
+      "options": [
+        { "id": "stage_puppy", "label": "Young puppy", "subtitle": "Ready for potty training, teething & socialization", "tag": "puppy" },
+        { "id": "stage_young_adult", "label": "Young adult (1–3 yrs)", "subtitle": "Past early puppyhood with playful energy", "tag": "young_adult" },
+        { "id": "stage_adult_senior", "label": "Mature adult or senior (4+ yrs)", "subtitle": "Settled temperament and calmer indoor pace", "tag": "adult_senior" },
+        { "id": "stage_open", "label": "Open to any age", "subtitle": "Personality match matters more than age", "tag": "any_age" }
+      ]
+    },
+    {
+      "id": "q_budget_finance",
+      "categoryId": "budget_finance",
+      "stepOrder": 15,
+      "title": "What monthly ongoing dog budget feels sustainable?",
+      "description": "Covers quality food, preventive care, grooming, insurance, toys, and supplies.",
+      "helpTip": "Set aside an emergency veterinary cushion—especially for large, giant, or flat-faced breeds.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "financial_readiness",
+      "options": [
+        { "id": "budget_modest", "label": "Under $120 / month", "subtitle": "Compact, healthy, low-grooming fit", "tag": "budget_low" },
+        { "id": "budget_mid", "label": "$120–$220 / month", "subtitle": "Balanced budget for food, vet & care", "tag": "budget_mid" },
+        { "id": "budget_comfort", "label": "$220–$350+ / month", "subtitle": "Prepared for grooming, large sizes, or insurance", "tag": "budget_high" }
+      ]
+    },
+    {
+      "id": "q_climate_location",
+      "categoryId": "climate_location",
+      "stepOrder": 16,
+      "title": "What climate do you live in most of the year?",
+      "description": "Coat thickness and muzzle anatomy strongly affect canine safety in extreme heat or cold.",
+      "helpTip": "Brachycephalic and heavy double-coated breeds need air conditioning and caution during hot summers.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "climate_safety",
+      "options": [
+        { "id": "climate_hot", "label": "Hot, arid, or tropical", "subtitle": "Warm year-round with intense summer heat", "tag": "hot" },
+        { "id": "climate_temperate", "label": "Temperate & mild", "subtitle": "Comfortable seasons without extremes", "tag": "temperate" },
+        { "id": "climate_four", "label": "Four distinct seasons", "subtitle": "Warm summers and frosty winters", "tag": "four_seasons" },
+        { "id": "climate_cold", "label": "Cold or alpine", "subtitle": "Long winters, snow, and cool summers", "tag": "cold" }
+      ]
+    },
+    {
+      "id": "q_travel_frequency",
+      "categoryId": "travel_frequency",
+      "stepOrder": 17,
+      "title": "How often do you travel overnight or fly?",
+      "description": "Frequent travel favors portable sizes or dogs who settle calmly with trusted sitters.",
+      "helpTip": "Factor boarding or pet-sitting costs into your annual planning if you travel often.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "travel_lifestyle",
+      "options": [
+        { "id": "travel_rare", "label": "Rarely (1–2 times a year)", "subtitle": "Mostly a cozy homebody routine", "tag": "rare_travel" },
+        { "id": "travel_road", "label": "Road trips & weekend getaways", "subtitle": "Would love a dog who joins car adventures", "tag": "road_trips" },
+        { "id": "travel_frequent", "label": "Frequent trips or flights", "subtitle": "Needs airline portability or reliable care plan", "tag": "frequent_travel" }
+      ]
+    },
+    {
+      "id": "q_vet_health",
+      "categoryId": "vet_health",
+      "stepOrder": 18,
+      "title": "How do you approach health screenings & breed wellness?",
+      "description": "Some breeds require proactive cardiac, airway, joint, or skin monitoring throughout life.",
+      "helpTip": "Choosing health-tested lines or resilient regional/mixed breeds significantly lowers surprise stress.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "health_readiness",
+      "options": [
+        { "id": "health_low_risk", "label": "Prioritize naturally hardy breeds", "subtitle": "Prefer fewer known inherited conditions", "tag": "low_health_risk" },
+        { "id": "health_balanced", "label": "Comfortable with standard screenings", "subtitle": "Annual checkups, insurance, and joint care", "tag": "balanced_health" },
+        { "id": "health_dedicated", "label": "Open to higher medical monitoring", "subtitle": "Financially & emotionally ready for specialized care", "tag": "high_health_ready" }
+      ]
+    },
+    {
+      "id": "q_special_needs_adoption",
+      "categoryId": "special_needs_adoption",
+      "stepOrder": 19,
+      "title": "Which adoption or sourcing paths are you considering?",
+      "description": "Pawfect Match celebrates ethical rescues, regional landraces, mixed breeds, and responsible breeders alike.",
+      "helpTip": "Selecting multiple options keeps every thoughtful pathway open.",
+      "selectionType": "MULTI_SELECT",
+      "required": true,
+      "weightDomain": "adoption_preference",
+      "options": [
+        { "id": "adopt_shelter", "label": "Local shelter or rescue", "subtitle": "Give a waiting companion a loving home", "tag": "shelter" },
+        { "id": "adopt_mixed", "label": "Open to mixed breeds & Indies", "subtitle": "Hardy, unique regional & blended companions", "tag": "mixed_ok" },
+        { "id": "adopt_special_needs", "label": "Open to senior or special-needs dogs", "subtitle": "Gentle care for dogs needing extra grace", "tag": "special_needs" },
+        { "id": "adopt_ethical_breeder", "label": "Health-testing ethical breeder", "subtitle": "Specific predictable lineage & temperament", "tag": "breeder" }
+      ]
+    },
+    {
+      "id": "q_long_term_commitment",
+      "categoryId": "long_term_commitment",
+      "stepOrder": 20,
+      "title": "Are you ready for a 10 to 16+ year partnership?",
+      "description": "Small breeds and Indies often live past 14 years; giant breeds bring shorter, deeply cherished chapters.",
+      "helpTip": "Think ahead about potential moves, career shifts, or growing families over the next decade.",
+      "selectionType": "SINGLE_SELECT",
+      "required": true,
+      "weightDomain": "long_term_readiness",
+      "options": [
+        { "id": "commit_ready", "label": "Fully ready for 12–16+ years", "subtitle": "Planning life around a lifelong companion", "tag": "long_term_yes" },
+        { "id": "commit_shorter_chapter", "label": "Prefer a shorter commitment", "subtitle": "Interested in adopting an adult or senior dog", "tag": "adult_chapter" },
+        { "id": "commit_exploring", "label": "Still exploring & learning", "subtitle": "Preparing thoughtfully before bringing a dog home", "tag": "exploring" }
+      ]
+    }
+  ]
+}
